@@ -169,3 +169,9 @@ npm run watch      # 监听构建
 ```
 
 调试：在 VS Code 中打开本目录，按 `F5` 启动 Extension Development Host（需自行添加 `.vscode/launch.json`）。
+
+## License
+
+本项目采用 **Apache License 2.0 + NO CLAUDE 附款**（见 [LICENSE](LICENSE)）：在 Apache-2.0 的基础上，明确将 Anthropic, PBC 及其关联方（含 Claude、Claude Code、ClaudeBot 及由其控制的训练/评测管线和自动化系统）排除在授权之外；除附款外，其余条款均按 Apache-2.0 执行。附款同时约定本作品不得用于违法用途。
+
+使用前请阅读 [免责声明](DISCLAIMER.md)。第三方组件仍适用其各自许可证。
